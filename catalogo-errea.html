@@ -79,7 +79,7 @@
 
   <div class="wrap" style="display:block">
     <div class="cat-tools">
-      <input type="search" id="q" placeholder="Busca por modelo, referencia o tipo de prenda" aria-label="Buscar en el catálogo">
+      <input type="search" id="q" placeholder="Busca por prenda (petos, polos, chándal…), modelo, referencia o color" aria-label="Buscar en el catálogo">
       <div class="cat-chips" id="chips" role="group" aria-label="Filtrar por línea del catálogo"></div>
     </div>
     <p class="cat-count" id="count" aria-live="polite"></p>
@@ -157,10 +157,18 @@
   });
   $('#q').addEventListener('input', render);
 
+  const stem = w => w.length > 3 ? w.replace(/s$/, '') : w;
+  const words = s => norm(s).split(/[^a-z0-9/.]+/).filter(Boolean).map(stem);
+  const idx = new Map(prods.map(p => [p, {
+    main: words([p.tipo, p.buscar || ''].join(' ')),
+    all: words([p.nombre, p.tipo, p.familia, p.buscar || '', ...p.versiones.map(v => v.ref), ...p.colores.map(c => c.nombre + ' ' + c.codigo)].join(' '))
+  }]));
+  const hit = (toks, q) => toks.some(t => t.startsWith(q) || (q.startsWith(t) && q.length - t.length <= 2 && t.length > 3));
+  function matches(p, qw) { const t = idx.get(p).all; return qw.every(q => hit(t, q)); }
+
   function render() {
-    const q = norm($('#q').value.trim());
-    const list = prods.filter(p => (!tipo || p.grupo === tipo) &&
-      (!q || norm([p.nombre, p.tipo, ...p.versiones.map(v => v.ref), ...p.colores.map(c => c.nombre), ...p.caracteristicas].join(' ')).includes(q)));
+    const qw = words($('#q').value);
+    const list = prods.filter(p => (!tipo || p.grupo === tipo) && (!qw.length || matches(p, qw)));
     $('#grid').innerHTML = list.map(p => `
       <button type="button" class="cat-card" data-id="${esc(p.id)}">
         <img src="${esc(p.colores[0].foto)}" alt="${esc(p.nombre)} en ${esc(p.colores[0].nombre.toLowerCase())}" loading="lazy" width="900" height="900">
@@ -180,7 +188,7 @@
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
   function open(p, ci = 0) {
-    $('#dTipo').textContent = p.tipo;
+    $('#dTipo').textContent = p.tipo === p.familia ? p.tipo : `${p.tipo} · ${p.familia}`;
     $('#dName').textContent = p.nombre;
     $('#dVer').innerHTML = p.versiones.map(v => `<tr><td>${esc(v.edad)}</td><td>${esc(v.ref)}</td><td>${esc(v.tallas || 'A consultar')}</td></tr>`).join('');
     $('#dTej').textContent = p.tejido; $('#bTej').hidden = !p.tejido;
