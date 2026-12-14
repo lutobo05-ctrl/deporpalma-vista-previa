@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B2545">
+<meta name="robots" content="noindex, nofollow">
+<title>Catálogo Erreà · DeporPalma</title>
+<meta name="description" content="EQUIPAMOS EQUIPOS. CREAMOS IDENTIDAD. Catálogo de prendas Erreà para clubes: referencias, tallas y colores del catálogo oficial. Pide presupuesto a DeporPalma.">
+<link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/index-CJ40C426.css">
+<style>
+  .cat-hero{background:var(--navy);color:var(--on-dark);padding:56px 0 40px}
+  .cat-hero h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1;margin:0 0 12px;letter-spacing:.01em}
+  .cat-hero p{max-width:720px;color:var(--on-dark-muted);font-size:1.1rem;margin:0}
+  .cat-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:28px 0 8px}
+  .cat-tools input[type=search]{flex:1 1 260px;min-height:48px;border:1px solid var(--line);border-radius:999px;padding:0 20px;font:inherit;font-size:1rem}
+  .cat-chips{display:flex;flex-wrap:wrap;gap:8px}
+  .cat-chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:inherit;font-weight:600;cursor:pointer;color:var(--fg)}
+  .cat-chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .cat-count{color:var(--muted);margin:8px 0 18px;font-size:.95rem}
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;padding-bottom:56px}
+  .cat-card{display:flex;flex-direction:column;text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;padding:0;font:inherit;color:inherit;transition:box-shadow .15s,transform .15s}
+  .cat-card:hover,.cat-card:focus-visible{box-shadow:0 8px 24px rgba(11,37,69,.12);transform:translateY(-2px)}
+  .cat-card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;display:block}
+  .cat-card .b{padding:14px 16px 16px;border-top:1px solid var(--line);display:grid;gap:4px}
+  .cat-card h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.35rem;margin:0;color:var(--navy)}
+  .cat-card .t{color:var(--muted);font-size:.95rem}
+  .cat-dots{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+  .cat-dots span{font-size:.8rem;color:var(--muted)}
+  .cat-empty{padding:40px 0 80px;color:var(--muted)}
+  dialog.cat-dlg{border:0;border-radius:16px;padding:0;max-width:960px;width:calc(100% - 24px);max-height:calc(100% - 24px)}
+  dialog.cat-dlg::backdrop{background:rgba(7,21,43,.6)}
+  .dlg-in{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .dlg-img{background:#fff;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--line)}
+  .dlg-img img{width:100%;aspect-ratio:1;object-fit:contain}
+  .dlg-b{padding:28px;display:grid;gap:14px;align-content:start}
+  .dlg-b h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:2rem;margin:0;color:var(--navy);line-height:1}
+  .dlg-b h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
+  .dlg-b ul{margin:0;padding-left:18px}
+  .dlg-b table{border-collapse:collapse;width:100%;font-size:.95rem}
+  .dlg-b td,.dlg-b th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+  .sw{display:flex;flex-wrap:wrap;gap:6px}
+  .sw button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:.9rem;cursor:pointer}
+  .sw button[aria-pressed=true]{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);font-weight:700}
+  .dlg-x{position:absolute;top:10px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:var(--soft);font-size:1.4rem;cursor:pointer}
+  .dlg-note{font-size:.9rem;color:var(--muted);margin:0}
+  .dlg-b .btn{justify-self:start}
+  .cat-foot-note{font-size:.85rem;color:var(--muted);padding-bottom:32px}
+  @media (max-width:720px){.dlg-img img{max-height:46vh}.dlg-in{grid-template-columns:1fr}.dlg-img{border-right:0;border-bottom:1px solid var(--line)}.dlg-b{padding:20px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./#inicio" aria-label="DeporPalma, inicio">
+      <span class="wordmark">DEPOR<span>PALMA</span></span>
+    </a>
+    <nav class="main" aria-label="Páginas">
+      <a href="./#inicio">Inicio</a>
+      <a href="./#que-hacemos">Qué hacemos</a>
+      <a href="./#clubes">Clubes</a>
+      <a href="./catalogo-errea.html" aria-current="page">Catálogo Erreà</a>
+      <a href="./#empresas">Empresas</a>
+      <a href="./#contacto">Contacto</a>
+      <a href="./#personaliza" class="nav-cta">Equipa tu club</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="cat-hero">
+    <div class="wrap" style="display:block">
+      <h1>Catálogo Erreà</h1>
+      <p>Prendas del catálogo oficial de Erreà con sus referencias, tallas y colores. Elige el modelo y te preparamos el presupuesto con la personalización de tu club.</p>
+    </div>
+  </section>
+
+  <div class="wrap" style="display:block">
+    <div class="cat-tools">
+      <input type="search" id="q" placeholder="Busca por modelo, referencia o tipo de prenda" aria-label="Buscar en el catálogo">
+      <div class="cat-chips" id="chips" role="group" aria-label="Filtrar por línea del catálogo"></div>
+    </div>
+    <p class="cat-count" id="count" aria-live="polite"></p>
+    <div class="cat-grid" id="grid"></div>
+    <p class="cat-empty" id="empty" hidden>No hay prendas que coincidan con la búsqueda.</p>
+    <p class="cat-foot-note">Datos, tallas, colores y fotos: catálogo oficial Erreà 2026. Algunos modelos son de pedido especial o hasta agotar existencias. Precio, disponibilidad y plazo se confirman en el presupuesto. Erreà® es marca registrada de Erreà Sport S.p.A.</p>
+  </div>
+</main>
+
+<dialog class="cat-dlg" id="dlg" aria-labelledby="dName">
+  <button class="dlg-x" type="button" id="dClose" aria-label="Cerrar">×</button>
+  <div class="dlg-in">
+    <div class="dlg-img"><img id="dImg" alt="" width="900" height="900"></div>
+    <div class="dlg-b">
+      <div><p class="dlg-note" id="dTipo"></p><h2 id="dName"></h2></div>
+      <div><h3>Color</h3><div class="sw" id="dSw" role="group" aria-label="Colores"></div></div>
+      <div><h3>Referencias y tallas</h3><table><thead><tr><th>Versión</th><th>Referencia</th><th>Tallas</th></tr></thead><tbody id="dVer"></tbody></table></div>
+      <div id="bTej"><h3>Tejido</h3><p class="dlg-note" id="dTej" style="color:var(--fg)"></p></div>
+      <div id="bCar"><h3>Características</h3><ul id="dCar"></ul></div>
+      <a class="btn" id="dWa" target="_blank" rel="noopener">Pedir presupuesto</a>
+      <p class="dlg-note">Se abre WhatsApp con el modelo y el color elegidos. Te confirmamos precio, tallas disponibles y plazo.</p>
+    </div>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <span class="wordmark">DEPOR<span>PALMA</span></span>
+      <p>Equipaciones y personalización para clubes y colectivos de Mallorca.</p>
+    </div>
+    <nav class="foot-col" aria-label="Páginas del pie">
+      <h2>Páginas</h2>
+      <a href="./#que-hacemos">Qué hacemos</a>
+      <a href="./#clubes">Clubes</a>
+      <a href="./catalogo-errea.html">Catálogo Erreà</a>
+      <a href="./#empresas">Empresas</a>
+      <a href="./#contacto">Contacto</a>
+    </nav>
+    <div class="foot-col">
+      <h2>Tienda</h2>
+      <p>Carrer Emili Darder, 31<br>07013 Palma</p>
+      <p>Lunes a viernes<br>10:00–13:30 y 16:00–19:00</p>
+      <a href="https://wa.me/34637636889" target="_blank" rel="noopener">WhatsApp 637 636 889</a>
+      <a href="tel:+34606384702">Móvil 606 384 702</a>
+    </div>
+    <div class="foot-legal">
+      <a href="./#aviso-legal">Aviso legal</a>
+      <a href="./#privacidad">Privacidad</a>
+      <a href="./#cookies">Cookies</a>
+      <span>Fotos: catálogo oficial Erreà. Erreà® es marca registrada de Erreà Sport S.p.A. © 2026 DeporPalma</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(async () => {
+  const WA = '34637636889';
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  let data;
+  try { data = await (await fetch('./catalogo-errea/datos.json')).json(); }
+  catch { $('#count').textContent = 'No se ha podido cargar el catálogo. Recarga la página.'; return; }
+  const prods = data.productos;
+  const tipos = (data.familias || [...new Set(prods.map(p => p.grupo))]).filter(f => prods.some(p => p.grupo === f));
+  let tipo = '';
+  $('#chips').innerHTML = ['Todos', ...tipos].map((t, i) =>
+    `<button type="button" class="cat-chip" data-t="${i ? esc(t) : ''}" aria-pressed="${i ? 'false' : 'true'}">${esc(t)}</button>`).join('');
+  $('#chips').addEventListener('click', e => {
+    const b = e.target.closest('.cat-chip'); if (!b) return;
+    tipo = b.dataset.t;
+    document.querySelectorAll('.cat-chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+    render();
+  });
+  $('#q').addEventListener('input', render);
+
+  function render() {
+    const q = norm($('#q').value.trim());
+    const list = prods.filter(p => (!tipo || p.grupo === tipo) &&
+      (!q || norm([p.nombre, p.tipo, ...p.versiones.map(v => v.ref), ...p.colores.map(c => c.nombre), ...p.caracteristicas].join(' ')).includes(q)));
+    $('#grid').innerHTML = list.map(p => `
+      <button type="button" class="cat-card" data-id="${esc(p.id)}">
+        <img src="${esc(p.colores[0].foto)}" alt="${esc(p.nombre)} en ${esc(p.colores[0].nombre.toLowerCase())}" loading="lazy" width="900" height="900">
+        <span class="b"><h2>${esc(p.nombre)}</h2><span class="t">${esc(p.tipo)} · ${esc(p.versiones.map(v => v.ref).join(' / '))}</span>
+        <span class="cat-dots"><span>${p.colores.length} ${p.colores.length === 1 ? 'color' : 'colores'}</span></span></span>
+      </button>`).join('');
+    $('#count').textContent = `${list.length} ${list.length === 1 ? 'prenda' : 'prendas'}`;
+    $('#empty').hidden = list.length > 0;
+  }
+
+  const dlg = $('#dlg');
+  $('#grid').addEventListener('click', e => {
+    const c = e.target.closest('.cat-card'); if (!c) return;
+    open(prods.find(p => p.id === c.dataset.id));
+  });
+  $('#dClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  function open(p, ci = 0) {
+    $('#dTipo').textContent = p.tipo;
+    $('#dName').textContent = p.nombre;
+    $('#dVer').innerHTML = p.versiones.map(v => `<tr><td>${esc(v.edad)}</td><td>${esc(v.ref)}</td><td>${esc(v.tallas || 'A consultar')}</td></tr>`).join('');
+    $('#dTej').textContent = p.tejido; $('#bTej').hidden = !p.tejido;
+    $('#dCar').innerHTML = p.caracteristicas.map(c => `<li>${esc(c)}</li>`).join(''); $('#bCar').hidden = !p.caracteristicas.length;
+    $('#dSw').innerHTML = p.colores.map((c, i) => `<button type="button" data-i="${i}" aria-pressed="false">${esc(c.nombre)}</button>`).join('');
+    $('#dSw').onclick = e => { const b = e.target.closest('button'); if (b) color(p, +b.dataset.i); };
+    color(p, ci);
+    if (!dlg.open) dlg.showModal();
+    history.replaceState(null, '', '#' + p.id);
+  }
+  function color(p, i) {
+    const c = p.colores[i];
+    $('#dImg').src = c.foto;
+    $('#dImg').alt = `${p.nombre} en ${c.nombre.toLowerCase()}`;
+    document.querySelectorAll('#dSw button').forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+    const msg = `Hola DeporPalma, quiero presupuesto de esta prenda del catálogo Erreà:\n` +
+      `${p.nombre} (${p.tipo})\nReferencias: ${p.versiones.map(v => `${v.edad} ${v.ref}`).join(', ')}\nColor: ${c.nombre} (${c.codigo})\n\n` +
+      `Club o colectivo:\nUnidades aproximadas:\nTallas:\nPersonalización (escudo, nombre, dorsal…):`;
+    $('#dWa').href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+  }
+  dlg.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+
+  render();
+  const fromHash = () => { const h = location.hash.slice(1); const pre = h && prods.find(p => p.id === h); if (pre) open(pre); };
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>
